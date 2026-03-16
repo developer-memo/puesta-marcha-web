@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puesta en Marcha - Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">
+        <h1>Puesta en Marcha</h1>
+      </div>
+
+      <nav>
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#hosting">Hosting</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <button id="btnModo" class="btn btn-secundario">Modo oscuro</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="tag">Proyecto académico</p>
+          <h2>Publicación y despliegue de una página web</h2>
+          <p>
+            Bienvenido al proyecto <strong>Puesta en Marcha</strong>, una propuesta
+            orientada a mostrar cómo diseñar, preparar y publicar una aplicación web
+            en un servicio de hosting de forma sencilla, moderna y profesional.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#hosting" class="btn btn-principal">Ver hosting</a>
+            <a href="#servicios" class="btn btn-secundario">Conocer más</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h3>Resumen del proyecto</h3>
+          <ul>
+            <li>✅ Diseño de una página principal</li>
+            <li>✅ Comparación de servicios de hosting</li>
+            <li>✅ Simulación de despliegue web</li>
+            <li>✅ Publicación en internet</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <h2 class="section-title">¿Qué incluye este proyecto?</h2>
+        <p class="section-subtitle">
+          Este sitio representa la fase inicial de publicación de una aplicación web.
+        </p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="icon">🌐</div>
+            <h3>Diseño Web</h3>
+            <p>
+              Estructuración de una página principal responsiva con HTML, CSS y JavaScript.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">🖥️</div>
+            <h3>Hosting</h3>
+            <p>
+              Análisis de plataformas que permiten almacenar y publicar sitios web en internet.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon">⚙️</div>
+            <h3>Despliegue</h3>
+            <p>
+              Simulación del proceso de carga, configuración y publicación del proyecto.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="hosting">
+      <div class="container">
+        <h2 class="section-title">Proveedores de hosting recomendados</h2>
+
+        <div class="hosting-grid">
+          <div class="hosting-card">
+            <h3>GitHub Pages</h3>
+            <p>Ideal para sitios estáticos y proyectos académicos.</p>
+            <span class="badge gratis">Gratis</span>
+          </div>
+
+          <div class="hosting-card">
+            <h3>Netlify</h3>
+            <p>Muy útil para despliegues rápidos y automatizados.</p>
+            <span class="badge mixto">Gratis / Pago</span>
+          </div>
+
+          <div class="hosting-card">
+            <h3>InfinityFree</h3>
+            <p>Opción gratuita con soporte para proyectos web básicos.</p>
+            <span class="badge gratis">Gratis</span>
+          </div>
+        </div>
+
+        <div class="recommendation">
+          <h3>Hosting seleccionado</h3>
+          <p>
+            Para este proyecto se recomienda <strong>GitHub Pages</strong> por ser gratuito,
+            fácil de configurar y apropiado para publicar páginas web estáticas.
+          </p>
+          <button id="btnMensaje" class="btn btn-principal">Mostrar recomendación</button>
+          <p id="mensajeHosting" class="mensaje"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacto">
+      <div class="container contacto-box">
+        <h2 class="section-title">Contacto del proyecto</h2>
+        <p>
+          Este sitio fue desarrollado como ejemplo para el taller
+          <strong>“Puesta en Marcha de una Página Web”</strong>.
+        </p>
+        <p><strong>Autor:</strong> Guillermo Tobon</p>
+        <p><strong>Correo:</strong> guillermo.tobon@uniminuto.edu.co</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Puesta en Marcha - Sitio de ejemplo académico Uniminuto</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
